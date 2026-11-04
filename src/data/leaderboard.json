@@ -133,6 +133,25 @@
     "overall": 68.07
   },
   {
+    "id": "hy-nomas",
+    "name": "Hy-Nomas",
+    "url": "https://hy-nomas.hy.tencent.com/",
+    "group": "world",
+    "interface": "Camera",
+    "size": "8.6",
+    "steps": "8",
+    "representation": false,
+    "scores": [
+      58.23,
+      77.41,
+      62.05,
+      57.32,
+      62.33,
+      78.35
+    ],
+    "overall": 67.75
+  },
+  {
     "id": "alayaworld-v1.1-stage3",
     "name": "AlayaWorld",
     "url": "https://alaya-lab.github.io/AlayaWorld/",
