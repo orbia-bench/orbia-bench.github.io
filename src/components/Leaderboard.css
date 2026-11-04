@@ -16,3 +16,7 @@ body .lb-panel{max-width:1120px;margin-inline:auto}
 .lb-legend{align-items:flex-start}.lb-legend p{max-width:740px;text-align:right;line-height:1.6}@media(max-width:650px){.lb-legend p{text-align:left}}
 
 .lb-logo.lb-logo-symbol{object-fit:cover;object-position:left center}
+
+.lb-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 22px;width:22px;height:22px;border-radius:5px;color:#8091a2}a.lb-link:hover,a.lb-link:focus-visible{background:#edf3f9;color:#2866a8}.lb-model a.lb-link svg{color:inherit}
+.lb-profile-link{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;color:#2866a8;text-decoration:none}.lb-profile-link:hover{text-decoration:underline}
+@media(max-width:650px){.lb-table .lb-model-heading{min-width:214px;width:214px}.lb-link{flex-basis:20px;width:20px;height:20px}}

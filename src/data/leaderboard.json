@@ -2,6 +2,7 @@
   {
     "id": "worldcrafter-fast",
     "name": "WorldCrafter-Fast",
+    "url": "https://drexubery.github.io/WorldCrafter/",
     "group": "world",
     "interface": "Camera",
     "size": "--",
@@ -20,6 +21,7 @@
   {
     "id": "solarwm-h3-ema-step-003900",
     "name": "SolarWM-H3",
+    "url": "https://junchao-cs.github.io/SolarWM-Web/",
     "group": "world",
     "interface": "Camera",
     "size": "33",
@@ -38,6 +40,7 @@
   {
     "id": "lyra2-dmd",
     "name": "Lyra2",
+    "url": "https://nv-tlabs.github.io/Project-Lyra/",
     "group": "world",
     "interface": "Camera",
     "size": "14",
@@ -56,6 +59,7 @@
   {
     "id": "evoke-stage3-post-distillation",
     "name": "EVOKE",
+    "url": "https://evoke-world.github.io/Evoke/",
     "group": "world",
     "interface": "Camera",
     "size": "14",
@@ -74,6 +78,7 @@
   {
     "id": "echo-wm",
     "name": "Echo-WM",
+    "url": "https://echo-team-joy-future-academy-jd.github.io/Echo-1.5-Page/wm/",
     "group": "world",
     "interface": "Camera",
     "size": "22",
@@ -92,6 +97,7 @@
   {
     "id": "gen3c",
     "name": "Gen3C",
+    "url": "https://research.nvidia.com/labs/toronto-ai/GEN3C/",
     "group": "world",
     "interface": "Camera",
     "size": "7",
@@ -110,6 +116,7 @@
   {
     "id": "mg3.5",
     "name": "Matrix game 3.5",
+    "url": "https://matrix-game-v3-5.github.io/",
     "group": "world",
     "interface": "Camera",
     "size": "5",
@@ -128,6 +135,7 @@
   {
     "id": "alayaworld-v1.1-stage3",
     "name": "AlayaWorld",
+    "url": "https://alaya-lab.github.io/AlayaWorld/",
     "group": "world",
     "interface": "Camera",
     "size": "15",
@@ -146,6 +154,7 @@
   {
     "id": "genie3",
     "name": "Genie3",
+    "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
     "group": "world",
     "interface": "Action",
     "size": "--",
@@ -164,6 +173,7 @@
   {
     "id": "lingbotv2",
     "name": "LingBot-World v2",
+    "url": "https://technology.robbyant.com/lingbot-world-v2",
     "group": "world",
     "interface": "Camera",
     "size": "14",
@@ -182,6 +192,7 @@
   {
     "id": "hy-worldplay",
     "name": "HY-WorldPlay",
+    "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
     "group": "world",
     "interface": "Camera",
     "size": "8",
@@ -200,6 +211,7 @@
   {
     "id": "sana-wm-streaming",
     "name": "SANA-WM",
+    "url": "https://nvlabs.github.io/Sana/WM/",
     "group": "world",
     "interface": "Camera",
     "size": "2.6",
@@ -218,6 +230,7 @@
   {
     "id": "happyoyster",
     "name": "HappyOyster",
+    "url": "https://www.happyoyster.com/",
     "group": "world",
     "interface": "Action",
     "size": "--",
@@ -236,6 +249,7 @@
   {
     "id": "cosmos3-nano",
     "name": "Cosmos3-Nano",
+    "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
     "group": "world",
     "interface": "Camera",
     "size": "16",
@@ -254,6 +268,7 @@
   {
     "id": "lingbot-v1-fast",
     "name": "LingBot-World v1",
+    "url": "https://technology.robbyant.com/lingbot-world",
     "group": "world",
     "interface": "Camera",
     "size": "14",
@@ -272,6 +287,7 @@
   {
     "id": "voyager",
     "name": "Voyager",
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
     "group": "world",
     "interface": "Camera",
     "size": "13",
@@ -290,6 +306,7 @@
   {
     "id": "dreamx-world-5b-ar",
     "name": "DreamX-World",
+    "url": "https://amap-ml.github.io/DreamX_World/",
     "group": "world",
     "interface": "Camera",
     "size": "5",
@@ -308,6 +325,7 @@
   {
     "id": "fantasyworld",
     "name": "FantasyWorld",
+    "url": "https://fantasy-amap.github.io/fantasy-world/",
     "group": "world",
     "interface": "Camera",
     "size": "14",
@@ -326,6 +344,7 @@
   {
     "id": "abot-world",
     "name": "ABot-World",
+    "url": "https://amap-cvlab.github.io/ABot-World/",
     "group": "world",
     "interface": "Action",
     "size": "5",
@@ -344,6 +363,7 @@
   {
     "id": "astra",
     "name": "Astra",
+    "url": "https://eternalevan.github.io/Astra-project/",
     "group": "world",
     "interface": "Camera",
     "size": "1.3",
@@ -362,6 +382,7 @@
   {
     "id": "seedance2.5",
     "name": "Seedance2.5",
+    "url": "https://seed.bytedance.com/en/seedance2_5",
     "group": "video",
     "interface": "Text",
     "size": "--",
@@ -380,6 +401,7 @@
   {
     "id": "kling3.0",
     "name": "Kling3.0",
+    "url": "https://kling.ai/dev/model-release/video-3-omni",
     "group": "video",
     "interface": "Text",
     "size": "--",
@@ -398,6 +420,7 @@
   {
     "id": "cosmos3-super-4step",
     "name": "Cosmos3-Super",
+    "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
     "group": "video",
     "interface": "Text",
     "size": "64",
@@ -416,6 +439,7 @@
   {
     "id": "hunyuanvideo1.5",
     "name": "HunyuanVideo1.5",
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
     "group": "video",
     "interface": "Text",
     "size": "8.3",
@@ -434,6 +458,7 @@
   {
     "id": "minimax-h3-base",
     "name": "MiniMax-H3",
+    "url": "https://www.minimax.io/blog/minimax-h3",
     "group": "video",
     "interface": "Text",
     "size": "33",
@@ -452,6 +477,7 @@
   {
     "id": "ltx2.5",
     "name": "LTX2.5",
+    "url": "https://ltx.io/model/ltx-2-5",
     "group": "video",
     "interface": "Text",
     "size": "22",
@@ -470,6 +496,7 @@
   {
     "id": "wan2.7",
     "name": "Wan2.7",
+    "url": "https://www.alibabacloud.com/blog/603009",
     "group": "video",
     "interface": "Text",
     "size": "--",
@@ -488,6 +515,7 @@
   {
     "id": "longcat",
     "name": "LongCat",
+    "url": "https://meituan-longcat.github.io/LongCat-Video/",
     "group": "video",
     "interface": "Text",
     "size": "13.6",
