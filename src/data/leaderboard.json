@@ -1,5 +1,24 @@
 [
   {
+    "id": "atlas",
+    "name": "Atlas",
+    "url": "https://www.worldlabs.ai/blog/atlas",
+    "group": "world",
+    "interface": "Camera",
+    "size": "14",
+    "steps": "8",
+    "representation": null,
+    "scores": [
+      93.26,
+      76.96,
+      83.55,
+      90.89,
+      71.12,
+      91.11
+    ],
+    "overall": 85.33
+  },
+  {
     "id": "worldcrafter-fast",
     "name": "WorldCrafter-Fast",
     "url": "https://drexubery.github.io/WorldCrafter/",
