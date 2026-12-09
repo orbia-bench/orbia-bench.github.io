@@ -38,6 +38,25 @@
     "overall": 80.5
   },
   {
+    "id": "anyflow-2-solarwm-h3",
+    "name": "AnyFlow 2.0",
+    "url": "https://nvlabs.github.io/AnyFlow/2.0/",
+    "group": "world",
+    "interface": "Camera",
+    "size": "33",
+    "steps": "4",
+    "representation": false,
+    "scores": [
+      82.0,
+      76.23,
+      68.3,
+      65.15,
+      65.16,
+      84.76
+    ],
+    "overall": 76.37
+  },
+  {
     "id": "solarwm-h3-ema-step-003900",
     "name": "SolarWM-H3",
     "url": "https://junchao-cs.github.io/SolarWM-Web/",
