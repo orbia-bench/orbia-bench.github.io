@@ -40,14 +40,16 @@
 @media (max-width: 480px) { .hero-eyebrow { font-size: 11px; letter-spacing: .1em; } .hero-btns { gap: 8px; } }
 @media (prefers-reduced-motion: reduce) { .hm-row, .hero-cue i { animation: none; } }
 
-.hero-team { margin: 20px 0 30px; font: 500 16px var(--sans); letter-spacing: .035em; color: rgba(244,239,228,.88); }
+.hero-team { margin: 16px 0 16px; font: 500 16px var(--sans); letter-spacing: .035em; color: rgba(244,239,228,.88); }
+.hero-venue { margin: 0 auto 28px; display: inline-flex; align-items: center; gap: 10px; padding: 8px 20px; border-radius: 999px; border: 1px solid rgba(243,207,131,.42); background: rgba(243,207,131,.10); backdrop-filter: blur(10px); font-family: var(--mono); font-weight: 600; font-size: 16px; letter-spacing: .2em; color: #f6dc9c; box-shadow: 0 4px 20px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,245,220,.14); }
+.hero-venue i { width: 7px; height: 7px; transform: rotate(45deg); background: #f3cf83; box-shadow: 0 0 10px rgba(243,207,131,.8); }
 .hero-institutions { display: flex; align-items: center; gap: 18px; height: 50px; }
 .hero-institutions img { object-fit: contain; filter: brightness(0) invert(1); opacity: .85; }
 .hero-nus { width: 94px; height: 46px; }
 .hero-lightspeed { width: 125px; height: 35px; }
 .hero-institutions > span { height: 26px; width: 1px; background: #ffffff35; }
 @media(max-width:800px) { .hero-foot { justify-content: space-between; } .hero-institutions { gap: 12px; } .hero-nus { width: 75px; height: 37px; } .hero-lightspeed { width: 99px; height: 28px; } .hero-cue { bottom: 68px; } }
-@media(max-width:480px) { .hero-team { font-size: 14px; margin: 18px 0 26px; } }
+@media(max-width:480px) { .hero-team { font-size: 14px; margin: 14px 0 12px; } .hero-venue { font-size: 14px; padding: 6px 16px; margin-bottom: 22px; } }
 /* Keep the university crest's original detail and colors legible on the hero. */
 .hero-institutions .hero-nus { filter: none; background: #f8f5ee; border-radius: 5px; padding: 4px 6px; opacity: 1; }
 

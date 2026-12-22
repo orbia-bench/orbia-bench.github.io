@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { asset, media } from '../lib/assets';
+import { media } from '../lib/assets';
 import './Hero.css';
 
 type HeroItem = { video: string; poster: string; caseId: string; source: string; template?: string };
@@ -60,6 +60,7 @@ export default function Hero({ items, mosaic, title, paperUrl, datasetUrl, codeU
       <h1 id="hero-title">ORB<span>IA</span></h1>
       <p className="hero-sub">{title.replace(/^ORBIA\s*[:：—-]\s*/i, '')}</p>
       <p className="hero-team">The ORBIA Team</p>
+      <p className="hero-venue"><i aria-hidden="true" />ICLR 2027</p>
       <div className="hero-btns">
         <a className="hbtn hbtn-glass" href={paperUrl} target="_blank" rel="noreferrer"><Icon kind="paper" />Paper</a>
         <a className="hbtn hbtn-glass" href={datasetUrl} target="_blank" rel="noreferrer"><Icon kind="dataset" />Dataset</a>

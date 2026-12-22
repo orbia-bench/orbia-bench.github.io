@@ -9,18 +9,62 @@
     "steps": "8",
     "representation": null,
     "scores": [
-      93.26,
-      76.96,
-      83.55,
-      90.89,
-      71.12,
-      91.11
+      93.21,
+      74.98,
+      81.35,
+      90.59,
+      74.02,
+      74.76
     ],
-    "overall": 85.33
+    "overall": 81.19,
+    "reach": 89.72,
+    "tailQuality": 44.34
+  },
+  {
+    "id": "worldverse",
+    "name": "WorldVerse",
+    "url": "https://world-verse.github.io",
+    "group": "world",
+    "interface": "Camera",
+    "size": "14",
+    "steps": "4",
+    "representation": true,
+    "scores": [
+      91.71,
+      70.1,
+      78.13,
+      87.88,
+      72.86,
+      68.28
+    ],
+    "overall": 77.41,
+    "reach": 92.5,
+    "tailQuality": 16.92
+  },
+  {
+    "id": "canova",
+    "name": "Canova-Space",
+    "url": "",
+    "group": "world",
+    "interface": "Camera",
+    "size": "14",
+    "steps": "4",
+    "representation": null,
+    "scores": [
+      88.02,
+      72.03,
+      78.16,
+      84.59,
+      68.12,
+      64.98
+    ],
+    "overall": 75.59,
+    "reach": 84.17,
+    "tailQuality": 39.59
   },
   {
     "id": "worldcrafter-fast",
-    "name": "WorldCrafter-Fast",
+    "name": "WorldCrafter",
     "url": "https://drexubery.github.io/WorldCrafter/",
     "group": "world",
     "interface": "Camera",
@@ -28,33 +72,16 @@
     "steps": "6",
     "representation": false,
     "scores": [
-      85.79,
-      73.26,
-      78.21,
-      84.77,
-      70.72,
-      86.85
+      85.77,
+      70.46,
+      74.54,
+      84.14,
+      73.95,
+      66.47
     ],
-    "overall": 80.5
-  },
-  {
-    "id": "anyflow-2-solarwm-h3",
-    "name": "AnyFlow 2.0",
-    "url": "https://nvlabs.github.io/AnyFlow/2.0/",
-    "group": "world",
-    "interface": "Camera",
-    "size": "33",
-    "steps": "4",
-    "representation": false,
-    "scores": [
-      82.0,
-      76.23,
-      68.3,
-      65.15,
-      65.16,
-      84.76
-    ],
-    "overall": 76.37
+    "overall": 75.24,
+    "reach": 81.67,
+    "tailQuality": 23.91
   },
   {
     "id": "solarwm-h3-ema-step-003900",
@@ -66,14 +93,37 @@
     "steps": "4",
     "representation": false,
     "scores": [
-      79.93,
-      74.76,
-      69.26,
-      70.28,
-      68.84,
-      84.05
+      79.7,
+      72.29,
+      64.21,
+      68.23,
+      71.34,
+      63.13
     ],
-    "overall": 76.32
+    "overall": 70.74,
+    "reach": 74.31,
+    "tailQuality": 31.67
+  },
+  {
+    "id": "anyflow-2-solarwm-h3",
+    "name": "AnyFlow 2.0",
+    "url": "https://nvlabs.github.io/AnyFlow/2.0/",
+    "group": "world",
+    "interface": "Camera",
+    "size": "33",
+    "steps": "4",
+    "representation": false,
+    "scores": [
+      81.63,
+      74.12,
+      62.58,
+      62.9,
+      67.29,
+      64.22
+    ],
+    "overall": 70.68,
+    "reach": 76.67,
+    "tailQuality": 43.43
   },
   {
     "id": "lyra2-dmd",
@@ -85,14 +135,16 @@
     "steps": "4",
     "representation": true,
     "scores": [
-      81.64,
-      71.37,
-      68.79,
-      70.25,
-      61.51,
-      82.31
+      81.43,
+      67.85,
+      65.06,
+      68.76,
+      64.51,
+      57.88
     ],
-    "overall": 74.77
+    "overall": 68.25,
+    "reach": 63.14,
+    "tailQuality": 14.59
   },
   {
     "id": "evoke-stage3-post-distillation",
@@ -104,14 +156,16 @@
     "steps": "3",
     "representation": true,
     "scores": [
-      66.47,
-      76.48,
-      68.81,
-      66.43,
-      68.02,
-      83.18
+      69.22,
+      74.32,
+      64.4,
+      65.45,
+      69.83,
+      60.59
     ],
-    "overall": 72.7
+    "overall": 67.79,
+    "reach": 46.11,
+    "tailQuality": 44.59
   },
   {
     "id": "echo-wm",
@@ -123,14 +177,16 @@
     "steps": "4",
     "representation": false,
     "scores": [
-      70.74,
-      75.02,
-      65.91,
-      61.42,
-      65.26,
-      82.69
+      69.97,
+      72.75,
+      59.97,
+      59.14,
+      68.05,
+      59.54
     ],
-    "overall": 72.24
+    "overall": 66.06,
+    "reach": 55.83,
+    "tailQuality": 41.33
   },
   {
     "id": "gen3c",
@@ -142,14 +198,16 @@
     "steps": "35",
     "representation": true,
     "scores": [
-      75.51,
-      67.55,
-      75.23,
-      68.58,
-      60.16,
-      78.96
+      75.27,
+      62.45,
+      73.32,
+      66.95,
+      63.15,
+      51.51
     ],
-    "overall": 71.95
+    "overall": 64.5,
+    "reach": 56.81,
+    "tailQuality": 12.23
   },
   {
     "id": "mg3.5",
@@ -161,14 +219,16 @@
     "steps": "3",
     "representation": true,
     "scores": [
-      64.18,
-      74.03,
-      66.93,
-      60.82,
-      54.61,
-      76.41
+      62.41,
+      71.5,
+      62.01,
+      58.83,
+      56.55,
+      50.48
     ],
-    "overall": 68.07
+    "overall": 60.88,
+    "reach": 47.78,
+    "tailQuality": 30.52
   },
   {
     "id": "hy-nomas",
@@ -180,14 +240,16 @@
     "steps": "8",
     "representation": false,
     "scores": [
-      58.23,
-      77.41,
-      62.05,
-      57.32,
-      62.33,
-      78.35
+      54.76,
+      75.57,
+      52.44,
+      52.28,
+      65.5,
+      52.84
     ],
-    "overall": 67.75
+    "overall": 59.46,
+    "reach": 12.92,
+    "tailQuality": 49.02
   },
   {
     "id": "alayaworld-v1.1-stage3",
@@ -199,14 +261,16 @@
     "steps": "4",
     "representation": true,
     "scores": [
-      61.68,
-      71.04,
-      70.17,
-      56.62,
-      58.92,
-      76.31
+      61.38,
+      67.46,
+      66.77,
+      52.1,
+      61.17,
+      47.08
     ],
-    "overall": 67.01
+    "overall": 59.11,
+    "reach": 41.81,
+    "tailQuality": 25.37
   },
   {
     "id": "genie3",
@@ -218,14 +282,16 @@
     "steps": "--",
     "representation": null,
     "scores": [
-      55.26,
-      74.43,
-      61.01,
-      54.41,
-      61.25,
-      83.15
+      53.58,
+      72.15,
+      53.1,
+      50.01,
+      63.52,
+      56.34
     ],
-    "overall": 66.72
+    "overall": 58.84,
+    "reach": 19.17,
+    "tailQuality": 38.38
   },
   {
     "id": "lingbotv2",
@@ -237,33 +303,16 @@
     "steps": "4",
     "representation": false,
     "scores": [
-      58.48,
-      75.34,
-      61.54,
-      52.0,
-      57.11,
-      77.28
+      56.72,
+      73.36,
+      52.87,
+      47.08,
+      58.97,
+      51.18
     ],
-    "overall": 65.98
-  },
-  {
-    "id": "hy-worldplay",
-    "name": "HY-WorldPlay",
-    "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
-    "group": "world",
-    "interface": "Camera",
-    "size": "8",
-    "steps": "4",
-    "representation": false,
-    "scores": [
-      45.26,
-      72.06,
-      66.84,
-      69.84,
-      70.34,
-      77.32
-    ],
-    "overall": 65.5
+    "overall": 57.98,
+    "reach": 12.08,
+    "tailQuality": 41.89
   },
   {
     "id": "sana-wm-streaming",
@@ -275,14 +324,37 @@
     "steps": "4+3",
     "representation": false,
     "scores": [
-      59.39,
-      73.22,
-      63.19,
-      51.95,
-      54.1,
-      75.03
+      58.96,
+      70.43,
+      57.13,
+      48.85,
+      55.44,
+      46.66
     ],
-    "overall": 65.08
+    "overall": 57.19,
+    "reach": 29.03,
+    "tailQuality": 39.48
+  },
+  {
+    "id": "hy-worldplay",
+    "name": "HY-WorldPlay",
+    "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+    "group": "world",
+    "interface": "Camera",
+    "size": "8",
+    "steps": "4",
+    "representation": false,
+    "scores": [
+      42.92,
+      68.61,
+      60.73,
+      67.53,
+      72.67,
+      47.94
+    ],
+    "overall": 56.34,
+    "reach": 27.92,
+    "tailQuality": 8.62
   },
   {
     "id": "happyoyster",
@@ -294,33 +366,16 @@
     "steps": "--",
     "representation": null,
     "scores": [
-      60.49,
-      68.78,
-      58.23,
-      46.31,
-      59.17,
-      78.25
+      60.35,
+      64.44,
+      50.09,
+      41.85,
+      61.23,
+      48.67
     ],
-    "overall": 64.34
-  },
-  {
-    "id": "cosmos3-nano",
-    "name": "Cosmos3-Nano",
-    "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
-    "group": "world",
-    "interface": "Camera",
-    "size": "16",
-    "steps": "30",
-    "representation": false,
-    "scores": [
-      35.7,
-      74.25,
-      66.78,
-      66.29,
-      70.1,
-      74.71
-    ],
-    "overall": 62.75
+    "overall": 55.69,
+    "reach": 13.64,
+    "tailQuality": 0.11
   },
   {
     "id": "lingbot-v1-fast",
@@ -332,14 +387,16 @@
     "steps": "4",
     "representation": false,
     "scores": [
-      49.12,
-      73.84,
-      59.56,
-      50.71,
-      58.93,
-      75.37
+      47.4,
+      71.49,
+      51.07,
+      45.42,
+      61.95,
+      46.1
     ],
-    "overall": 62.73
+    "overall": 53.82,
+    "reach": 15.56,
+    "tailQuality": 37.17
   },
   {
     "id": "voyager",
@@ -351,14 +408,16 @@
     "steps": "50",
     "representation": true,
     "scores": [
-      60.92,
-      68.05,
-      58.65,
-      43.72,
-      46.32,
-      78.04
+      60.39,
+      63.8,
+      49.56,
+      37.42,
+      47.21,
+      48.66
     ],
-    "overall": 62.72
+    "overall": 53.47,
+    "reach": 37.64,
+    "tailQuality": 26.8
   },
   {
     "id": "dreamx-world-5b-ar",
@@ -370,14 +429,37 @@
     "steps": "4",
     "representation": false,
     "scores": [
-      48.99,
-      74.96,
-      60.96,
-      48.7,
-      48.73,
-      74.82
+      48.74,
+      72.77,
+      53.03,
+      44.87,
+      49.8,
+      45.33
     ],
-    "overall": 61.79
+    "overall": 53.22,
+    "reach": 24.58,
+    "tailQuality": 42.8
+  },
+  {
+    "id": "cosmos3-nano",
+    "name": "Cosmos3-Nano",
+    "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
+    "group": "world",
+    "interface": "Camera",
+    "size": "16",
+    "steps": "30",
+    "representation": false,
+    "scores": [
+      34.43,
+      71.34,
+      59.92,
+      64.59,
+      72.72,
+      41.04
+    ],
+    "overall": 51.9,
+    "reach": 13.47,
+    "tailQuality": 26.65
   },
   {
     "id": "fantasyworld",
@@ -389,14 +471,16 @@
     "steps": "50",
     "representation": true,
     "scores": [
-      39.16,
-      70.7,
-      63.08,
-      60.17,
-      63.53,
-      72.51
+      38.83,
+      67.08,
+      54.05,
+      56.91,
+      67.01,
+      41.41
     ],
-    "overall": 60.64
+    "overall": 51.14,
+    "reach": 18.19,
+    "tailQuality": 23.39
   },
   {
     "id": "abot-world",
@@ -408,14 +492,16 @@
     "steps": "4",
     "representation": false,
     "scores": [
-      47.06,
-      66.97,
-      57.47,
-      45.22,
-      48.32,
-      76.32
+      44.58,
+      61.71,
+      48.61,
+      40.8,
+      48.38,
+      43.64
     ],
-    "overall": 58.87
+    "overall": 48.53,
+    "reach": 22.64,
+    "tailQuality": 0.0
   },
   {
     "id": "astra",
@@ -427,14 +513,16 @@
     "steps": "50",
     "representation": false,
     "scores": [
-      28.45,
-      61.3,
-      59.38,
-      44.74,
-      59.91,
-      67.31
+      26.67,
+      51.89,
+      47.94,
+      38.69,
+      61.16,
+      31.41
     ],
-    "overall": 52.3
+    "overall": 38.92,
+    "reach": 2.92,
+    "tailQuality": 0.0
   },
   {
     "id": "seedance2.5",
@@ -446,14 +534,16 @@
     "steps": "--",
     "representation": null,
     "scores": [
-      43.23,
-      76.97,
-      72.84,
-      67.7,
-      72.54,
-      80.39
+      42.2,
+      74.83,
+      68.09,
+      65.3,
+      76.02,
+      51.19
     ],
-    "overall": 67.44
+    "overall": 58.83,
+    "reach": 15.83,
+    "tailQuality": 45.29
   },
   {
     "id": "kling3.0",
@@ -465,14 +555,16 @@
     "steps": "--",
     "representation": null,
     "scores": [
-      38.58,
-      77.38,
-      69.14,
-      63.32,
-      71.3,
-      79.3
+      37.63,
+      75.39,
+      63.56,
+      60.71,
+      74.78,
+      48.54
     ],
-    "overall": 65.23
+    "overall": 55.78,
+    "reach": 13.33,
+    "tailQuality": 45.58
   },
   {
     "id": "cosmos3-super-4step",
@@ -484,14 +576,16 @@
     "steps": "4",
     "representation": null,
     "scores": [
-      27.92,
-      79.04,
-      66.04,
-      69.75,
-      74.55,
-      79.73
+      26.53,
+      77.23,
+      58.9,
+      67.41,
+      77.99,
+      46.97
     ],
-    "overall": 63.72
+    "overall": 51.44,
+    "reach": 7.78,
+    "tailQuality": 51.35
   },
   {
     "id": "hunyuanvideo1.5",
@@ -503,14 +597,16 @@
     "steps": "12",
     "representation": false,
     "scores": [
-      36.09,
-      77.07,
-      63.12,
-      57.44,
-      71.31,
-      78.96
+      31.7,
+      74.89,
+      53.9,
+      52.97,
+      74.01,
+      46.95
     ],
-    "overall": 63.27
+    "overall": 51.37,
+    "reach": 13.75,
+    "tailQuality": 47.11
   },
   {
     "id": "minimax-h3-base",
@@ -522,33 +618,16 @@
     "steps": "50",
     "representation": null,
     "scores": [
-      32.48,
-      78.09,
-      63.36,
-      55.79,
-      69.42,
-      77.51
+      31.19,
+      76.25,
+      55.51,
+      50.48,
+      73.39,
+      44.44
     ],
-    "overall": 62.0
-  },
-  {
-    "id": "ltx2.5",
-    "name": "LTX2.5",
-    "url": "https://ltx.io/model/ltx-2-5",
-    "group": "video",
-    "interface": "Text",
-    "size": "22",
-    "steps": "8+3",
-    "representation": null,
-    "scores": [
-      26.51,
-      77.96,
-      64.81,
-      60.25,
-      71.64,
-      77.3
-    ],
-    "overall": 61.25
+    "overall": 50.69,
+    "reach": 7.64,
+    "tailQuality": 49.31
   },
   {
     "id": "wan2.7",
@@ -560,14 +639,37 @@
     "steps": "--",
     "representation": null,
     "scores": [
-      31.31,
-      76.46,
-      65.96,
-      54.35,
-      64.19,
-      75.79
+      31.11,
+      74.43,
+      58.82,
+      49.36,
+      67.39,
+      43.52
     ],
-    "overall": 60.55
+    "overall": 49.89,
+    "reach": 5.42,
+    "tailQuality": 43.02
+  },
+  {
+    "id": "ltx2.5",
+    "name": "LTX2.5",
+    "url": "https://ltx.io/model/ltx-2-5",
+    "group": "video",
+    "interface": "Text",
+    "size": "22",
+    "steps": "8+3",
+    "representation": null,
+    "scores": [
+      26.36,
+      75.94,
+      57.48,
+      57.54,
+      75.11,
+      43.76
+    ],
+    "overall": 49.32,
+    "reach": 3.89,
+    "tailQuality": 47.01
   },
   {
     "id": "longcat",
@@ -579,13 +681,15 @@
     "steps": "16",
     "representation": false,
     "scores": [
-      23.76,
-      77.3,
-      58.89,
-      47.77,
-      64.11,
-      74.22
+      23.48,
+      75.45,
+      49.21,
+      42.85,
+      66.68,
+      38.5
     ],
-    "overall": 57.18
+    "overall": 44.05,
+    "reach": 2.78,
+    "tailQuality": 49.75
   }
 ]
