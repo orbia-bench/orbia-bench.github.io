@@ -210,6 +210,31 @@
     "tailQuality": 12.23
   },
   {
+    "id": "sensa",
+    "name": "SenSa",
+    "url": "https://github.com/sensa-jepa",
+    "group": "world",
+    "interface": "Camera",
+    "size": "--",
+    "steps": "--",
+    "representation": null,
+    "tags": [
+      "CPU-only",
+      "8-core CPU"
+    ],
+    "scores": [
+      71.42,
+      54.61,
+      73.73,
+      88.85,
+      67.52,
+      51.61
+    ],
+    "overall": 63.81,
+    "reach": 68.75,
+    "tailQuality": 0.0
+  },
+  {
     "id": "mg3.5",
     "name": "Matrix game 3.5",
     "url": "https://matrix-game-v3-5.github.io/",
