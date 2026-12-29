@@ -42,6 +42,31 @@
     "tailQuality": 16.92
   },
   {
+    "id": "worldbind-fast",
+    "name": "WorldBind",
+    "url": "https://jarrentwu1031.github.io/WorldBind/",
+    "group": "world",
+    "interface": "Camera",
+    "size": "--",
+    "steps": "6",
+    "representation": true,
+    "tags": [
+      "distilled",
+      "6-step"
+    ],
+    "scores": [
+      87.44,
+      72.17,
+      74.5,
+      85.77,
+      75.75,
+      68.29
+    ],
+    "overall": 76.8,
+    "reach": 81.25,
+    "tailQuality": 27.17
+  },
+  {
     "id": "canova",
     "name": "Canova-Space",
     "url": "",
